@@ -1,0 +1,123 @@
+{
+  "summary": {
+    "total_tests": 16,
+    "passed_tests": 13,
+    "failed_tests": 3,
+    "success_rate": 81.25,
+    "timestamp": "2025-11-29T18:07:24.257535"
+  },
+  "results": [
+    {
+      "test": "Database Initialization",
+      "success": true,
+      "message": "All tables created successfully",
+      "details": null,
+      "timestamp": "2025-11-29T18:07:19.453215"
+    },
+    {
+      "test": "Device Creation",
+      "success": true,
+      "message": "Device created with ID: 1",
+      "details": null,
+      "timestamp": "2025-11-29T18:07:19.487546"
+    },
+    {
+      "test": "Device Retrieval",
+      "success": true,
+      "message": "Device retrieved successfully",
+      "details": null,
+      "timestamp": "2025-11-29T18:07:19.497070"
+    },
+    {
+      "test": "Device Status Update",
+      "success": true,
+      "message": "Status updated successfully",
+      "details": null,
+      "timestamp": "2025-11-29T18:07:19.533702"
+    },
+    {
+      "test": "Telemetry Insertion",
+      "success": true,
+      "message": "Telemetry stored with ID: 1",
+      "details": null,
+      "timestamp": "2025-11-29T18:07:19.564265"
+    },
+    {
+      "test": "Telemetry Retrieval",
+      "success": true,
+      "message": "Retrieved 1 events",
+      "details": null,
+      "timestamp": "2025-11-29T18:07:19.576703"
+    },
+    {
+      "test": "Telemetry Statistics",
+      "success": true,
+      "message": "Total events: 1",
+      "details": null,
+      "timestamp": "2025-11-29T18:07:19.628756"
+    },
+    {
+      "test": "Command Creation",
+      "success": true,
+      "message": "Command created with ID: 1",
+      "details": null,
+      "timestamp": "2025-11-29T18:07:19.682792"
+    },
+    {
+      "test": "Command Retrieval",
+      "success": true,
+      "message": "Retrieved 0 pending commands",
+      "details": null,
+      "timestamp": "2025-11-29T18:07:19.724169"
+    },
+    {
+      "test": "Command Repository Tests",
+      "success": false,
+      "message": "misuse of aggregate: COUNT()",
+      "details": null,
+      "timestamp": "2025-11-29T18:07:19.764512"
+    },
+    {
+      "test": "AI Processing",
+      "success": true,
+      "message": "AI processed telemetry with 0 anomalies",
+      "details": null,
+      "timestamp": "2025-11-29T18:07:19.764612"
+    },
+    {
+      "test": "Anomaly Detection",
+      "success": false,
+      "message": "No anomalies detected when expected",
+      "details": null,
+      "timestamp": "2025-11-29T18:07:19.764619"
+    },
+    {
+      "test": "Remediation Actions",
+      "success": true,
+      "message": "No actions needed (normal behavior)",
+      "details": null,
+      "timestamp": "2025-11-29T18:07:19.764626"
+    },
+    {
+      "test": "Server Startup",
+      "success": false,
+      "message": "Server responded with status 404",
+      "details": null,
+      "timestamp": "2025-11-29T18:07:22.769179"
+    },
+    {
+      "test": "Concurrent Operations",
+      "success": true,
+      "message": "Processed 5 concurrent batches",
+      "details": null,
+      "timestamp": "2025-11-29T18:07:24.237909"
+    },
+    {
+      "test": "Concurrent Data Integrity",
+      "success": true,
+      "message": "Data integrity maintained: 51 events",
+      "details": null,
+      "timestamp": "2025-11-29T18:07:24.253501"
+    }
+  ]
+}

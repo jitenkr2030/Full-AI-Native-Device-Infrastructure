@@ -1,0 +1,139 @@
+{
+  "summary": {
+    "total_tests": 16,
+    "passed_tests": 15,
+    "failed_tests": 1,
+    "success_rate": 93.75,
+    "timestamp": "2025-11-29T18:09:59.656097"
+  },
+  "results": [
+    {
+      "category": "Database",
+      "test": "Device Creation",
+      "status": true,
+      "message": "Created device with ID: 5",
+      "details": null,
+      "timestamp": "2025-11-29T18:09:59.521466"
+    },
+    {
+      "category": "Database",
+      "test": "Device Retrieval",
+      "status": true,
+      "message": "Device retrieved successfully",
+      "details": null,
+      "timestamp": "2025-11-29T18:09:59.533164"
+    },
+    {
+      "category": "Database",
+      "test": "Telemetry Storage",
+      "status": true,
+      "message": "Stored telemetry with ID: 557",
+      "details": null,
+      "timestamp": "2025-11-29T18:09:59.560193"
+    },
+    {
+      "category": "Database",
+      "test": "Command Creation",
+      "status": true,
+      "message": "Created command with ID: 3",
+      "details": null,
+      "timestamp": "2025-11-29T18:09:59.588607"
+    },
+    {
+      "category": "Database",
+      "test": "Statistics Query",
+      "status": true,
+      "message": "Retrieved 53 events",
+      "details": null,
+      "timestamp": "2025-11-29T18:09:59.607280"
+    },
+    {
+      "category": "AI Engine",
+      "test": "Normal Operation",
+      "status": true,
+      "message": "Anomalies: 0, Actions: 0",
+      "details": null,
+      "timestamp": "2025-11-29T18:09:59.608673"
+    },
+    {
+      "category": "AI Engine",
+      "test": "CPU Spike Detection",
+      "status": true,
+      "message": "Anomalies: 2, Actions: 1",
+      "details": null,
+      "timestamp": "2025-11-29T18:09:59.611187"
+    },
+    {
+      "category": "AI Engine",
+      "test": "Memory Leak Detection",
+      "status": false,
+      "message": "Expected anomaly: True, Got: False",
+      "details": null,
+      "timestamp": "2025-11-29T18:09:59.613564"
+    },
+    {
+      "category": "AI Engine",
+      "test": "Disk Space Alert",
+      "status": true,
+      "message": "Anomalies: 1, Actions: 1",
+      "details": null,
+      "timestamp": "2025-11-29T18:09:59.615858"
+    },
+    {
+      "category": "AI Engine",
+      "test": "Total Anomaly Detection",
+      "status": true,
+      "message": "Total anomalies detected: 3",
+      "details": null,
+      "timestamp": "2025-11-29T18:09:59.615882"
+    },
+    {
+      "category": "AI Engine",
+      "test": "Total Remediation Actions",
+      "status": true,
+      "message": "Total actions generated: 2",
+      "details": null,
+      "timestamp": "2025-11-29T18:09:59.615889"
+    },
+    {
+      "category": "Architecture",
+      "test": "C Client Library",
+      "status": true,
+      "message": "C integration files: Present",
+      "details": null,
+      "timestamp": "2025-11-29T18:09:59.618442"
+    },
+    {
+      "category": "Architecture",
+      "test": "Database Models",
+      "status": true,
+      "message": "Database models: Complete",
+      "details": null,
+      "timestamp": "2025-11-29T18:09:59.618459"
+    },
+    {
+      "category": "Architecture",
+      "test": "AI Engine Components",
+      "status": true,
+      "message": "AI components: Complete",
+      "details": null,
+      "timestamp": "2025-11-29T18:09:59.618468"
+    },
+    {
+      "category": "Architecture",
+      "test": "Web Dashboard",
+      "status": true,
+      "message": "Dashboard: Present",
+      "details": null,
+      "timestamp": "2025-11-29T18:09:59.618960"
+    },
+    {
+      "category": "Architecture",
+      "test": "Documentation",
+      "status": true,
+      "message": "README: Present",
+      "details": null,
+      "timestamp": "2025-11-29T18:09:59.619454"
+    }
+  ]
+}

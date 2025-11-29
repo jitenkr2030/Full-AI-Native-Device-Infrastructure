@@ -1,0 +1,71 @@
+# Full AI-Native Device + Infrastructure Platform Requirements
+# Core dependencies for the enhanced platform with AI capabilities
+
+# HTTP Server and Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# Database
+sqlalchemy==2.0.23
+alembic==1.13.1
+
+# Authentication and Security
+PyJWT==2.8.0
+cryptography==41.0.8
+bcrypt==4.1.2
+
+# Data Processing and Analysis
+numpy==1.26.4
+pandas==2.1.4
+scipy==1.11.4
+
+# AI/ML Libraries
+torch==2.1.2
+transformers==4.36.2
+scikit-learn==1.3.2
+
+# HTTP Client and API
+httpx==0.25.2
+requests==2.31.0
+
+# Data Validation
+pydantic==2.5.2
+pydantic-settings==2.1.0
+
+# JSON Handling
+orjson==3.9.10
+
+# Configuration
+python-dotenv==1.0.0
+pyyaml==6.0.1
+
+# Logging and Monitoring
+structlog==23.2.0
+prometheus-client==0.19.0
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+
+# Development Tools
+black==23.11.0
+isort==5.12.0
+flake8==6.1.0
+
+# Optional: For production deployment
+gunicorn==21.2.0
+celery==5.3.4
+redis==5.0.1
+
+# Platform-specific dependencies (auto-installed based on OS)
+# For Linux systems:
+# gcc, g++, make for C extensions compilation
+
+# For development:
+jupyter==1.0.0
+notebook==7.0.6
+
+# For documentation:
+sphinx==7.2.6
+sphinx-rtd-theme==1.3.0
